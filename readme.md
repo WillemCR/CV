@@ -19,8 +19,9 @@ Gedreven en leergierige webdeveloper met een passie voor technologie en innovati
 - Engels – Vloeiend, professioneel niveau (mondeling en schriftelijk)
 
 **Technische vaardigheden**
-- Front-end: HTML, CSS, Tailwind CSS, Bootstrap, JavaScript, jQuery, Chart.js
+- Front-end: HTML, CSS, Tailwind CSS, Bootstrap, VueJS, JavaScript, jQuery, Chart.js
 - Back-end: .NET, PHP, Laravel
+- Dev-ops: Linux, Docker, Nginx
 - Overige: Ervaring met computergebruik en kleine hardware-reparaties
 
 ---
