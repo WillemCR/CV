@@ -19,10 +19,16 @@ Gedreven en leergierige webdeveloper met een passie voor technologie en innovati
 - Engels – Vloeiend, professioneel niveau (mondeling en schriftelijk)
 
 **Technische vaardigheden**
-- Front-end: HTML, CSS, Tailwind CSS, Bootstrap, VueJS, JavaScript, jQuery, Chart.js
-- Back-end: .NET, PHP, Laravel
-- Dev-ops: Linux, Docker, Nginx
-- Overige: Ervaring met computergebruik en kleine hardware-reparaties
+- **Front-end** – JavaScript, TypeScript, Vue 3, Nuxt 3, React, HTML, CSS, Tailwind CSS, Bootstrap, jQuery, Chart.js en Swiper
+- **Back-end en CMS** – PHP, Laravel, Node.js, Python, .NET en MODX
+- **Databases** – PostgreSQL en MySQL
+- **Ontwikkeling en beheer** – Git, Linux, Bash, Docker en Nginx
+- **Desktopontwikkeling** – Linux-widgets bouwen met Quickshell (QML)
+- **Testen** – End-to-endtests schrijven met Playwright, onder meer voor de React- en TypeScript-webapp Maxym
+- **AI-ondersteund ontwikkelen** – AI inzetten om technische alternatieven te vergelijken en tests uit te werken
+- **Overige** – Ervaring met computergebruik en kleine hardware-reparaties
+
+Voorbeelden van mijn werk staan op [willemvanede.nl](https://willemvanede.nl/).
 
 ---
 
