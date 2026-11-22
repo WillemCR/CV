@@ -103,7 +103,7 @@ Voorbeelden van mijn werk staan op [willemvanede.nl](https://willemvanede.nl/).
 ## Opleiding
 
 **ROC A12, Ede**  
-*MBO Applicatieontwikkeling – Specialisatie Webdevelopment* | 2021 – heden
+*MBO Applicatieontwikkeling – Specialisatie Webdevelopment* | 2021 – 2026
 
 - Ontwerpen en bouwen van websites en applicaties voor desktop en mobiel
 - Werken met databases, authenticatie- en rollenbeheer
